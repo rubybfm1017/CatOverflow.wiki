@@ -27,3 +27,5 @@ Cat Overflow, a Stack Overflow clone, is a site for cat lovers to ask and answer
 6. **Upvote / Downvote Answer**
    * users can upvote and downvote any answer
    * users can only upvote or downvote for once
+
+7. **README**
