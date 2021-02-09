@@ -1,7 +1,4 @@
 * /
-  * homepage
-
-* /feed
 
     * QuestionIndex
 
