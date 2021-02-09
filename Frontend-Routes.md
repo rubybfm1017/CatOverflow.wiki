@@ -20,6 +20,11 @@
 
   * QuestionShow
 
+     * Answers
+
+       * AnswersForm
+        
+
 * /questions/:questionId/edit
 
   * QuestionForm
