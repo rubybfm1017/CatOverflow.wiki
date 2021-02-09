@@ -20,7 +20,8 @@
         "body": " ",
         "user_id": 3,
         "questionId": 1,
-        "votes": 0
+        "upvotes": 0,
+        "downvotes": 5
       }
     },
     "users": {
