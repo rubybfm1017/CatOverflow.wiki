@@ -1,41 +1,59 @@
+```json
 {
-  entities: {
- questions: {
-       1: {
-            id: 1,
-         title: " ",
-          body: " ",
-       user_id: 1,
-     answer_id: [7,5],
-         votes: 0
-          }
+  "entities": {
+    "questions": {
+      "1": {
+        "id": 1,
+        "title": " ",
+        "body": " ",
+        "user_id": 1,
+        "answer_id": [
+          7,
+          5
+        ],
+        "votes": 0
+      }
     },
-   answers: {
-       1: {
-            id: 1,
-          body: " ",
-       user_id: 3,
-    questionId: 1,
-         votes: 0
-          }
-    }
-     users: {
-      1: {
-                  id: 1,
-             username: "catlover",
-               email: "catlover@gmail.com",
-         question_id: [1,4],
-          answer_ids: [2,7]
-        }
-      },
-   },
-     ui: {
-    loading: true/false
+    "answers": {
+      "1": {
+        "id": 1,
+        "body": " ",
+        "user_id": 3,
+        "questionId": 1,
+        "votes": 0
+      }
+    },
+    "users": {
+      "1": {
+        "id": 1,
+        "username": "catlover",
+        "email": "catlover@gmail.com",
+        "question_id": [
+          1,
+          4
+        ],
+        "answer_ids": [
+          2,
+          7
+        ]
+      }
+    },
+    
   },
-  errors: {
-    login: ["Incorrect username/password"],
-    questionForm: ["title cannot be blank"],
+  "ui": {
+    "loading": true
   },
-  session: { currenUserId: 50}
- } 
-
+  "errors": {
+    "login": [
+      "Incorrect username/password"
+    ],
+    "questionForm": [
+      "title cannot be blank"
+    ],
+    
+  },
+  "session": {
+    "currenUserId": 50
+  }
+}
+```
