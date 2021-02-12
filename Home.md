@@ -8,6 +8,8 @@ Welcome to the Cat Overflow wiki!
 
 [Backend Routes](https://github.com/rubybfm1017/CatOverflow/wiki/Backend-Routes)
 
+[Frontend Routes](https://github.com/rubybfm1017/CatOverflow/wiki/Frontend-Routes)
+
 
 
 
