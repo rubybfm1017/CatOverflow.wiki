@@ -4,4 +4,6 @@ Welcome to the Cat Overflow wiki!
 
 [Database Schema](https://github.com/rubybfm1017/full-stack-project/wiki/Database-Schema)
 
+[Sample State](https://github.com/rubybfm1017/CatOverflow/wiki/Sample-State)
+
 
